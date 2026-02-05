@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Be My Valentine 💝</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial;
+      background: pink;
+      margin-top: 150px;
+    }
+    button {
+      font-size: 24px;
+      padding: 15px 30px;
+      margin: 20px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+    }
+    .yes {
+      background: red;
+      color: white;
+    }
+    .no {
+      background: white;
+    }
+  </style>
+</head>
+<body>
+
+<h1>📄 Did you submit your proof of investments? 📄</h1>
+
+<button class="yes" onclick="yes()">Yes 📃</button>
+<button class="no" onmouseover="move()">No 🙈</button>
+
+<script>
+  function yes() {
+    window.location.href =
+      "https://wa.me/?text=Yes!%20I%20will%20be%20your%20Valentine%20%F0%9F%92%95";
+  }
+  function move() {
+    event.target.style.position = "absolute";
+    event.target.style.left = Math.random() * 80 + "%";
+    event.target.style.top = Math.random() * 80 + "%";
+  }
+</script>
+
+</body>
+</html>
